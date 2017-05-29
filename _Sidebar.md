@@ -1,11 +1,11 @@
 # Beginning With Bootstrap
-[[What is Bootstrap and Why?]]
++ [[What is Bootstrap and Why?]]
 
-[[Getting Started Bootstrap]]
++ [[Getting Started Bootstrap]]
 
-[[Creating Basic HTML File]]
++ [[Creating Basic HTML File]]
 
-[[Adding the Bootstrap Framework]]
++ [[Adding the Bootstrap Framework]]
 
 # Advance With Bootstrap
 [[Interfaces]]
