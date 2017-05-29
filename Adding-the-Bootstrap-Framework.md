@@ -1,12 +1,12 @@
 # Adding the Bootstrap Framework
 To get Bootstrap acting on our content, we'll need to import a few extra items on our page.
 
-```
+```html
 <!doctype html>
 <html lang="en">
     <head>
         <title>Begining With BootStrap</title>
-        **<link href='css/bootstrap.min.css rel='stylesheet'>** 
+        <link href='css/bootstrap.min.css' rel='stylesheet'>
     </head>
     <body>
        ...
@@ -15,11 +15,11 @@ To get Bootstrap acting on our content, we'll need to import a few extra items o
 ```
 
 And save into index.html. Now, let's see what happen to your web page.
-By adding this <link ...> tag, we're set on the styling of the web page for now.
+By adding this `<link ...>` tag, we're set on the styling of the web page for now.
 
 But, to get some behavior to our page. We need to add some javascript into the page.
 
-```
+```html
 <!doctype html>
 <html lang="en">
     <head>
@@ -29,13 +29,11 @@ But, to get some behavior to our page. We need to add some javascript into the p
     <body>
        ...
 
-
-       **<script  src="http://code.jquery.com/jquery-3.2.1.min.js"
+       <script  src="http://code.jquery.com/jquery-3.2.1.min.js"
           integrity="sha256-hwg4gsxgFZhOsEEamdOYGBf13FyQuiTwlAQgxVSNgt4="  
-          crossorigin="anonymous"></script>**
-       **<script src="js/bootstrap.min.js"></script>**
+          crossorigin="anonymous"></script>
+       <script src="js/bootstrap.min.js"></script>
     </body>
 </html>
-
 ``` 
- 
+Now, our page ready for behavior from Javascript.! 
