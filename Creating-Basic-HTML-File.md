@@ -25,4 +25,4 @@ Create your first basic HTML file without Bootstrap using code as below:
 </html>
 
 ```
-Please try file from your browser to see how it's look.
+Save it into any path. And named it as index.html. Then, render index.html file above from your browser to see how it looks.
