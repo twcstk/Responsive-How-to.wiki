@@ -1,11 +1,9 @@
-# Overview
+# Beginning With Bootstrap
 [[What is Bootstrap and Why?]]
 
-[[Browser benefits]]
+[[Getting Started Bootstrap]]
 
-[[Features]]
+[[Creating Basic HTML File]]
 
-[[Examples]]
-
-# Test design
+# Advance With Bootstrap
 [[Interfaces]]
