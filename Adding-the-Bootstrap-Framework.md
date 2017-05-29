@@ -37,3 +37,4 @@ But, to get some behavior to our page. We need to add some javascript into the p
 </html>
 ``` 
 Now, our page ready for behavior from Javascript.! 
+But, If you look to your web page, the visual of HTML took the size of the browser. To improve on this we will start using only bootstrap CSS without coding any new CSS to our page.
