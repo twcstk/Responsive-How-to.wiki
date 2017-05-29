@@ -1,5 +1,5 @@
 # Overview
-[[Quick start]]
+[[What is Bootstrap and Why?]]
 
 [[Browser benefits]]
 
