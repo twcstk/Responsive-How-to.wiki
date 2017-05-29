@@ -6,4 +6,4 @@ _Please ask permission to distribute this document by sending email to this addr
 The tutorial is written for Bootstrap Training. 
 
 * [What is Bootstrap and Why?](https://github.com/twcstk/Responsive-How-to/wiki/What-is-Bootstrap-and-Why%3F)
-* Installing Bootstrap
+* Getting Started Bootstrap
