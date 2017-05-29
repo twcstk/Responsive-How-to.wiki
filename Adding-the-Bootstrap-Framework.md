@@ -31,7 +31,8 @@ But, to get some behavior to our page. We need to add some javascript into the p
 
 
        **<script  src="http://code.jquery.com/jquery-3.2.1.min.js"
-  integrity="sha256-hwg4gsxgFZhOsEEamdOYGBf13FyQuiTwlAQgxVSNgt4="  crossorigin="anonymous"></script>**
+          integrity="sha256-hwg4gsxgFZhOsEEamdOYGBf13FyQuiTwlAQgxVSNgt4="  
+          crossorigin="anonymous"></script>**
        **<script src="js/bootstrap.min.js"></script>**
     </body>
 </html>
