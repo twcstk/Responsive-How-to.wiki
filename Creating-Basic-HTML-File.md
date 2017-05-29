@@ -8,8 +8,8 @@ Create your first basic HTML file without Bootstrap using code as below:
     </head>
     <body>
         <h1>Begining With BootStrap</h1>
-        <h2>The Fastest Way to Space</h2>
-        <p>Make your way yo space in the comfort of your own rocket, elevator or transporter.</p>
+        <h2>The Fastest Way to Responsiver</h2>
+        <p>Make your way to responsiver in the comfort of your own rocket, elevator or transporter.</p>
         <button type='button'>Take the Tour</button>
         <button type='button'>Book Tickets Now</button>
 
