@@ -7,5 +7,5 @@ The tutorial is written for Bootstrap Training.
 
 * [What is Bootstrap and Why?](https://github.com/twcstk/Responsive-How-to/wiki/What-is-Bootstrap-and-Why%3F)
 * [Getting Started Bootstrap](https://github.com/twcstk/Responsive-How-to/wiki/Getting-Started-Bootstrap)
-* [Creating Basic HTML File]((https://github.com/twcstk/Responsive-How-to/wiki/Creating-Basic-HTML-File)
-* [Adding the Bootstrap Framework]((https://github.com/twcstk/Responsive-How-to/wiki/Adding-the-Bootstrap-Framework)
+* [Creating Basic HTML File](https://github.com/twcstk/Responsive-How-to/wiki/Creating-Basic-HTML-File)
+* [Adding the Bootstrap Framework](https://github.com/twcstk/Responsive-How-to/wiki/Adding-the-Bootstrap-Framework)
