@@ -1,6 +1,6 @@
 # Basic HTML
 Create your first basic HTML file without Bootstrap using code as below:
-```
+```html
 <!doctype html>
 <html lang="en">
     <head>
