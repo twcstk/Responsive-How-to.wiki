@@ -1,5 +1,5 @@
 # Basic HTML
-Create your first basic HTML file using code as below:
+Create your first basic HTML file without Bootstrap using code as below:
 ```
 <!doctype html>
 <html lang="en">
