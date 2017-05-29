@@ -5,4 +5,5 @@ _Please ask permission to distribute this document by sending email to this addr
 
 The tutorial is written for Bootstrap Training. 
 
-* What is Bootstrap and Installing Software
+* What is Bootstrap and Why?
+* Installing Bootstrap
