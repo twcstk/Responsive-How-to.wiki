@@ -3,7 +3,9 @@
 
 [[Getting Started Bootstrap]]
 
-[[Creating Basic HTML File]]
+[[Creating Basic HTML File W/O Bootstrap]]
+
+[[Adding the Bootstrap Framework]]
 
 # Advance With Bootstrap
 [[Interfaces]]
