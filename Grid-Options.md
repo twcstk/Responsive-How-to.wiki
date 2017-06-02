@@ -89,4 +89,16 @@ If we preview the page again in a small mode. We will see features that don't lo
 
 ![override](https://github.com/twcstk/Responsive-How-to/blob/master/images/bootstrap-override.png)
 
+It's because `col-xs-offset-1` is being applied to "small" AND "Medium" AND "Large" resolution. So wee need to remove offset from small resolution upward. The code are below
 
+```html
+       <div class='col-sm-4 col-xs-10  col-xs-offset-1 col-sm-offset-0' >
+       <h3> Book Today!</h3>
+     </div> 
+     <div class='col-sm-4 col-xs-6' >
+       <h3> Book Today!</h3>
+     </div> 
+     <div class='col-sm-4 col-xs-6' >
+       <h3> Book Today!</h3>
+     </div> 
+```
