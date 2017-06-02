@@ -12,6 +12,7 @@
 ## Chapter 3
 + [[Grid System #1]]
 + [[Grid System #2]]
++ [[Bootstrp Grid Design]]
 
 # Advance With Bootstrap
 [[To be continued....]]
