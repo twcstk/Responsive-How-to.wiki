@@ -13,6 +13,7 @@
 + [[Grid System #1]]
 + [[Grid System #2]]
 + [[Bootstrap Grid Design]]
++ [[Grid Options]]
 
 # Advance With Bootstrap
 [[To be continued....]]
