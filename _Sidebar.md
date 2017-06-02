@@ -15,6 +15,10 @@
 + [[Bootstrap Grid Design]]
 + [[More on Grid Design]]
 + [[Grid Options]]
++ [[Hiding Things]]
+
+## Chapter 4
++ [[Typography]]
 
 # Advance With Bootstrap
 [[To be continued....]]
