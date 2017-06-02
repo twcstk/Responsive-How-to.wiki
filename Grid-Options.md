@@ -102,3 +102,4 @@ It's because `col-xs-offset-1` is being applied to "small" AND "Medium" AND "Lar
        <h3> Book Today!</h3>
      </div> 
 ```
+Next we will do hidding the image. !
