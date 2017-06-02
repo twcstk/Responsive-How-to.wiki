@@ -79,10 +79,14 @@ This will center thsis column giving it a column of spacing on each side.
      <div class='col-sm-4 col-xs-6' >
        <h3> Book Today!</h3>
      </div> 
-
-
-
 ```
+Let's test it. Now you will see **Book Today!** nis centering on the screen. And it has empty 1 column in a left & right. **Go Anywhere** and **RocketBus** has 6 column to take it on an entire row.
 
+**Import thing to know here:** We used only 11 columns to accomplished the centering concept. There is one column on the right wasn't use. And remember the order of class items does not matter.
+
+### Overriding Offset for Small Screen
+If we preview the page again in a small mode. We will see features that don't look like our expected. 
+
+![override](https://github.com/twcstk/Responsive-How-to/blob/master/images/bootstrap-override.png)
 
 
