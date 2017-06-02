@@ -9,7 +9,7 @@ Let's look at our code in html. The pattern of coding to manage bootstrap column
 ```html
 <body>
      <div class='container'>
-        <div class='cool-md-12'>
+        <div class='col-md-12'>
           <h1>Begining With BootStrap</h1>
         </div>
         <div class='col-md-6>
