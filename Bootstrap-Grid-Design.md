@@ -1,4 +1,4 @@
-## Bootstrap Grid Design
+## Using class of Bootstrap Grid System
 
 For good starting point of Grid Design, we will start with medium screen size. Bootstrap use `.col-md-*` for denoting the number of columns. 
 
