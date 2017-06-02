@@ -49,4 +49,40 @@ The result of rendering will hard to read the content.
 
 ![cantread](https://github.com/twcstk/Responsive-How-to/blob/master/images/bootstrap-xs4-cantread.png) 
 
-We can do better than that. As our design goal (as picture above) need to have **Book Today!** more interesting and have 10 columns and have 1 column offset before. 
+We can do better than that. As our design goal (as the Goal picture above) need to have **Book Today!** more interesting and have 10 columns and have 1 column offset before. And the rest of features will have 6 columns for an extra small device. 
+
+So, from the requirements above - we put below code to structure the content as need. And let see what its look from your browser.
+
+```html
+     <div class='col-sm-4 col-xs-12' >
+       <h3> Book Today!</h3>
+     </div> 
+     <div class='col-sm-4 col-xs-6' >
+       <h3> Book Today!</h3>
+     </div> 
+     <div class='col-sm-4 col-xs-6' >
+       <h3> Book Today!</h3>
+     </div> 
+```
+**The Book Today!** is on a different row when you test on extra small size. But it took up all 12 column. We still need to improve it by making it stand out a little bit more. 
+
+### Centering Feature for Extra Small Screens
+This will center thsis column giving it a column of spacing on each side.
+
+```html
+     <div class='col-sm-4 col-xs-10  col-xs-offset-1' >
+       <h3> Book Today!</h3>
+     </div> 
+     <div class='col-sm-4 col-xs-6' >
+       <h3> Book Today!</h3>
+     </div> 
+     <div class='col-sm-4 col-xs-6' >
+       <h3> Book Today!</h3>
+     </div> 
+
+
+
+```
+
+
+
