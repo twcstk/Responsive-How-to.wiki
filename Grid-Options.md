@@ -1,6 +1,6 @@
-## Our Goal Mobile Layout
+## Our Goal for Mobile Layout
 
-From our HTML code now, It looks nice on our desktop. Let's try to resize down to the mobile size. To see what will be happened, if we use it on the phone. 
+From our HTML code now, It looks nice on our desktop. Let's try to resize our browser to the mobile size. To see what will be happened, if we use it on the phone. 
 
 ![First TestonMobile](https://github.com/twcstk/Responsive-How-to/blob/master/images/bootstrap-testmobile.png)
 
@@ -10,13 +10,43 @@ Our Goal for mobile will look like picture below
 
 ![Goal-AllSize](https://github.com/twcstk/Responsive-How-to/blob/master/images/bootstrap-Goal-Allsize.png)
 
-We don't really need to display an image on small screen and also to do with features on horizontal space. But, we need to have a feature  **Book Today!** on its own row. Since that is a more important thing.
+We don't really need to display an image on the small screen and also to do with features of horizontal space. But, we need to have a feature  **Book Today!** on its own row. Since that is a more important thing.
 
 ## Designing for all Size Screens
 
-| Grid Size     | Grid Class   | Offset Class     | Screen Size |  Device Type    |
-| ------------- |:------------:| ----------------:|------------:|----------------:|
-| Extra Small   | .col-xs-*    | .col-xs-offset-* |  < 768px    |  Mobile         |
-| Small         | .col-sm-*    | .col-sm-offset-* |    768px+   |  Tablet         |
-| Medium        | .col-md-*    | .col-md-offset-* |    992px+   |  Laptop/Desktop |
-| Large         | .col-lg-*    | .col-lg-offset-* |   1170px+   |  Big Desktop    |
+Bootstrap grid system work across multiple devices with a below table. 
+* You can have a different layout for each specific screen size. 
+* It's great for specifying the minimum width for elements which made layout used on many phones. 
+* If no others size overrides the `col-xs-*` category. its impact is felt across all screen sizes.
+
+| Grid Size     | Grid Class   | Offset Class     | Screen Size | Device Type    |
+| ------------- |:------------:| :---------------:|------------:| ---------------|
+| Extra Small   | .col-xs-*    | .col-xs-offset-* |      0px+   | Mobile         |
+| Small         | .col-sm-*    | .col-sm-offset-* |    768px+   | Tablet         |
+| Medium        | .col-md-*    | .col-md-offset-* |    992px+   | Laptop/Desktop |
+| Large         | .col-lg-*    | .col-lg-offset-* |   1170px+   | Big Desktop    |
+
+So, now let start modify our page for mobile as well.
+
+## Adding Grids for Extra Small Screens
+
+One way to do that with our features in a page, We could use the extra small grids, but there is a bit problem about readability which too small.
+
+```html
+   <div class='row'>
+      <div class='col-xs-4'>
+         <h3>Book Today!</h3>
+      </div>
+      <div class='col-xs-4'>
+         <h3>Go Anywhere</h3>
+      </div>
+      <div class='col-xs-4'>
+         <h3>RocketBus&reg;</h3>
+      </div>
+   </div>
+```
+The result of rendering will hard to read the content.
+
+![cantread](https://github.com/twcstk/Responsive-How-to/blob/master/images/bootstrap-xs4-cantread.png) 
+
+We can do better than that. As our design goal (as picture above) need to have **Book Today!** more interesting and have 10 columns and have 1 column offset before. 
