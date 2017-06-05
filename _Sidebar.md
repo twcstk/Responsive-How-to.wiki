@@ -19,6 +19,7 @@
 
 ## Chapter 4
 + [[Typography]]
++ [[Adding Stylesheet]]
 
 # Advance With Bootstrap
 [[To be continued....]]
