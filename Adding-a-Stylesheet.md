@@ -28,7 +28,7 @@ We want to style all icons under `.feature` class
 ```
 **css/main.css**
 ```css
-   .feature .gylphicon {
+   .feature .glyphicon {
       font-size: 32px;
     }
 ```
@@ -37,7 +37,7 @@ We want to style all icons under `.feature` class
 We can set our color with icon same as font color.
 **css/main.css**
 ```css
-   .feature .gylphicon {
+   .feature .glyphicon {
       font-size: 32px;
       color: red;
     }
