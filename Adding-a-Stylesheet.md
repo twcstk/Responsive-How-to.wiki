@@ -29,7 +29,7 @@ We want to style all icons under `.feature` class
 **css/main.css**
 ```css
    .feature .gylphicon {
-      font-szie: 32px;
+      font-size: 32px;
     }
 ```
 
