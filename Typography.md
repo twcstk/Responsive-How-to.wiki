@@ -109,3 +109,5 @@ And for the rest of all featured
        <h3>RocketBus&reg;</h3>
      </div> 
 ```
+But, when we go to browser  and see icons were very small. Why ?
+If you remember how bootstrap set our font-size, it is 14 px. We need to bump this up. How to do it ?
