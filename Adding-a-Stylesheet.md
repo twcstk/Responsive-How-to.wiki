@@ -45,6 +45,7 @@ We can set our color with icon same as font color.
 
 #### Cleaning up our Footer
 One part of the page that we haven't look into just yet. It's a footer. Our code of footer will look like below
+Please add these below code at bottom of your page as footer your **index.html**
 
 ```html
  <div class='footer'>
@@ -93,4 +94,39 @@ One part of the page that we haven't look into just yet. It's a footer. Our code
 </div>
 ```
 
+![footer](https://github.com/twcstk/Responsive-How-to/blob/master/images/bootstrap-footer-bullet.png)
+
+This section is called the "footer" on web page. Let's see about footer, there is a bulltet for our items when we use `ul` tag. It's normal behavior of the web page. But, it's not our really wanted. 
+
+#### How to get-rid-off bullet icon using Bootstrap Class
+
+Below here is code for a section of the footer. 
+
+```html
+      <div class='...'>
+        <h4>Links</h4>
+        <ul>
+          <li><a href='#'>Home</a></li>
+          <li><a href='#'>Tickets</a></li>
+          <li><a href='#'>Stations</a></li>
+        </ul>
+      </div>
+
+```
+We can remove those bullets by adding Bootstrap class `.list-unstyled` 
+
+```html
+      <div class='...'>
+        <h4>Links</h4>
+        <ul class='list-unstyled'>
+          <li><a href='#'>Home</a></li>
+          <li><a href='#'>Tickets</a></li>
+          <li><a href='#'>Stations</a></li>
+        </ul>
+      </div>
+
+```
+And there is `.list-inline` class to show items on horizontally rather than vertically.
+
+![No-bullet](https://github.com/twcstk/Responsive-How-to/blob/master/images/bootstrap-footer-nobullet.png)
 
