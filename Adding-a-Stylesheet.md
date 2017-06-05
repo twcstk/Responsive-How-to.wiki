@@ -20,7 +20,7 @@ We want to style all icons under `.feature` class
 ```html
    <div class='row features'>
       <div class='...'>
-         <i class='glyphicon glyphicon-pencil'></i>
+         <i class='glyphicon glyphicon-inbox'></i>
          <h3>Book Today!</h3> 
       </div>
        ...
@@ -33,6 +33,20 @@ We want to style all icons under `.feature` class
     }
 ```
 
+#### Changing the Icon Color
+We can set our color with icon same as font color.
+**css/main.css**
+```css
+   .feature .gylphicon {
+      font-size: 32px;
+      color: red;
+    }
+```
 
+#### Cleaning up our Footer
+One part of the page that we haven't look into just yet. It's a footer.
+Bootstrap provides some classes to make working with lists easier
+
+ 
 
 
