@@ -13,5 +13,27 @@ In a Web world, we're generally concerned with Font. Including what Font, the Si
     background-color: #fff;
   }
 ```
-This css overriding our font family("Helvetica Neue") and change font color to Dark Gray (color:#333) for the whole page. But when you use `<H1>` tag, font size is bigger than normal. 
+This css overriding our font family("Helvetica Neue") and change font color to Dark Gray (color:#333) for the whole page. 
+## To overrride Typography of page 
+There are 2 ways
+1. Use tag that changes the typography of the page. Eg. `<H1>` tag, the font size is bigger than normal.
+1. Use some typography of CSS classes that Bootstrap provided
+
+Now, let's try to know more about some typography CSS classes from Bootstrap
+
+#### Using the `.lead` Typography Class 
+
+Let's see how can we make our lead text stand out more from our main section of the page.
+
+```html
+   <div class='row'>
+      <div class='col-md-6'>
+       <h2>The Fastest Way to Responsiver</h2>
+       <p>Make your way to responsive ....</p>
+      </div> ...
+   </div>
+```
+
+
+ 
 
