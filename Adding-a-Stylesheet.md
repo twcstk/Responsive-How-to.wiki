@@ -126,7 +126,6 @@ We can remove those bullets by adding Bootstrap class `.list-unstyled`
       </div>
 
 ```
-And there is `.list-inline` class to show items on horizontally rather than vertically.
-
 ![No-bullet](https://github.com/twcstk/Responsive-How-to/blob/master/images/bootstrap-footer-nobullet.png)
 
+**NOTE:** And there is another remove-bullet class from Bootstrap, which is `.list-inline` class to show items on horizontally rather than vertically.
