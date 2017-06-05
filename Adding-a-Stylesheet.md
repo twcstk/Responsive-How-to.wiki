@@ -18,7 +18,7 @@ We will set our style in the `main.css` Stylesheet file, which w 'll add **AFTER
 #### To increasing the Icon Font Size 
 We want to style all icons under `.feature` class
 ```html
-   <div class='row features'>
+   <div class='row feature'>
       <div class='...'>
          <i class='glyphicon glyphicon-inbox'></i>
          <h3>Book Today!</h3> 
