@@ -22,7 +22,7 @@
 + [[Adding a Stylesheet]]
 
 ## Chapter 5
-+ [[More on Bootstrap Style improving]]
++ [[More on Bootstrap Style]]
 
 # Advance With Bootstrap
 [[To be continued....]]
