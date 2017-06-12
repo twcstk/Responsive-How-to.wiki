@@ -5,7 +5,7 @@ By wrap all of the content into a `<div>` tag and using class "container".
 ```html
 <body>
      <div class='container'>
-        <h1>Begining With BootStrap</h1>
+        <h1>Begining With Bootstrap</h1>
         <h2>The Fastest Way to Responsiver</h2>
         <p>Make your way to responsiver in the comfort of your own rocket, elevator or transporter.</p>
         <button type='button'>Take the Tour</button>
