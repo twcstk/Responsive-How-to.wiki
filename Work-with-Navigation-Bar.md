@@ -11,19 +11,22 @@ We would like a title of the page to really stand out. And we really want some i
   <div class='container '>
     <div class='row'>
       <div class='col-md-12'>
-      <h1>Begining With BootStrap</h1>
+      <h1>Begining With Bootstrap</h1>
       </div>
     </div>
  </div>
 ```
 One major different of navigation is, we have no longer to use a grid in the navigation system. So, we can remove row and grid column out of source code. 
 
-**Why we don't use a grid here? **
-_Because, we want our elements here in the navigation to be determined by its content rather than by a grid system. _ We will see how that allows us to build more flexible navigation throughout this section.  
+**Why we don't use a grid here?**
+
+`Because we want our elements here in the navigation to be determined by its content rather than by a grid system.`
+
+We will see how that allows us to build more flexible navigation throughout this section.  
 
 ```html
   <div class='container '>
-      <h1>Begining With BootStrap</h1>
+      <h1>Begining With Bootstrap</h1>
 
     </div>
  </div>
@@ -32,7 +35,7 @@ We'll start our navigation with some of links that are already in our footer.
 
 ```html
   <div class='container '>
-      <h1>Begining With BootStrap</h1>
+      <h1>Begining With Bootstrap</h1>
       <ul>
          <li><a href='tickets.html'>Tickets</a></li>
          <li><a href='stations.html'>Stations</a></li>
@@ -40,4 +43,23 @@ We'll start our navigation with some of links that are already in our footer.
       </ul>
     </div>
  </div>
+```
+Let's check to see ,how it's look like so far....
+
+![Add link](https://github.com/twcstk/Responsive-How-to/blob/master/images/bootstrap-nav-step01.png)
+
+If you see from the preview updated page, there are default bullet icon next to unorder-list. We will definitely clean those up. 
+1) Convert H1 tag to link to link to our home page. (index.html) 
+
+```html
+  <div class='container '>
+      <a href='/'>Begining With Bootstrap</a>
+      <ul>
+         <li><a href='tickets.html'>Tickets</a></li>
+         <li><a href='stations.html'>Stations</a></li>
+         <li><a href='about.html'>About</a></li>
+      </ul>
+    </div>
+ </div>
+
 ```
