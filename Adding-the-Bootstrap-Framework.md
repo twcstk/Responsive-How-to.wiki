@@ -5,7 +5,7 @@ To get Bootstrap acting on our content, we'll need to import a few extra items o
 <!doctype html>
 <html lang="en">
     <head>
-        <title>Begining With BootStrap</title>
+        <title>Begining With Bootstrap</title>
         <link href='css/bootstrap.min.css' rel='stylesheet'>
     </head>
     <body>
@@ -23,7 +23,7 @@ But, to get some behavior to our page. We need to add some javascript into the p
 <!doctype html>
 <html lang="en">
     <head>
-        <title>Begining With BootStrap</title>
+        <title>Begining With Bootstrap</title>
         <link href='css/bootstrap.min.css rel='stylesheet'> 
     </head>
     <body>
