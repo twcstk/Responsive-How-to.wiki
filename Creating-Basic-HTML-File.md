@@ -4,20 +4,20 @@ Create your first basic HTML file without Bootstrap using code as below:
 <!doctype html>
 <html lang="en">
     <head>
-        <title>Begining With BootStrap</title>
+        <title>Begining With Bootstrap</title>
     </head>
     <body>
-        <h1>Begining With BootStrap</h1>
+        <h1>Begining With Bootstrap</h1>
         <h2>The Fastest Way to Responsiver</h2>
         <p>Make your way to responsiver in the comfort of your own rocket, elevator or transporter.</p>
         <button type='button'>Take the Tour</button>
         <button type='button'>Book Tickets Now</button>
 
         <h3>Book Today!</h3>
-        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. </p>
+        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s when an unknown printer took a galley of type and scrambled it to make a type specimen book. </p>
         
         <h3>Go Anywhere</h3>
-        <p>It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</p>
+        <p>It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularized in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</p>
        
         <h3>RocketBus&reg;</h3>
         <p>Etiam nunc turpis, mattis id nibh eget, laoreet elementum lectus. Quisque ut orci sed dui lacinia suscipit. Aliquam ligula lectus, euismod a tincidunt</p>
