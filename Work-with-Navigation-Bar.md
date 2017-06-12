@@ -49,7 +49,7 @@ Let's check to see ,how it's look like so far....
 ![Add link](https://github.com/twcstk/Responsive-How-to/blob/master/images/bootstrap-nav-step01.png)
 
 If you see from the preview updated page, there are default bullet icon next to unorder-list. We will definitely clean those up. 
-1) Convert H1 tag to link to link to our home page. (index.html) 
+1) Convert `H1` tag to link to link to our home page. (index.html) 
 
 ```html
   <div class='container '>
@@ -61,5 +61,45 @@ If you see from the preview updated page, there are default bullet icon next to 
       </ul>
     </div>
  </div>
-
 ```
+2)  Add class `.navbar-brand` into `a` tag. This Bootstrap class specifies that the text or images represented your brand and will be position way over to the left side of the page.  If you check in your browser now, our link elements and navigation brand are at least on the same line. 
+
+`.navbar-brand` is a great place for you to put your site logo as well. And it's a common pattern at the very top of your left corner of your website, link back to your homepage. And it's a place that people will have the first look when they visit the page.
+
+3) To clean up bullet from the link, One easy way to use component `.nav` in `<ul>` element. This will add padding and define for all items are links.
+
+```html
+  <div class='container '>
+      <a href='/' class='navbar-brand'>Begining With Bootstrap</a>
+      <ul class='nav'> ...  </ul>
+    </div>
+ </div>
+```
+`.nav` is similar to `.btn` or `.glyphicon`. It's starting point that we can use with other classes.
+
+4) **`.nav` Modifiers**
+
+There are few modifiers for the `.nav` class with modifiers that we can be used throughout a page. or main-navigation or a subnav on your page.
+
+```htm
+<ul class='nav  nav-pills'> ... </ul>
+```
+It's created unorder-list on the same line and round corner for each items.
+![nav-pills](https://github.com/twcstk/Responsive-How-to/blob/master/images/bootstrap-nav-pills-active.png)
+```html
+<ul class='nav  nav-tabs'> ... </ul>
+```
+It's created unorder-list on the same line with tab style for each items.
+![nav-tabs](https://github.com/twcstk/Responsive-How-to/blob/master/images/bootstrap-nav-tabs-active.png)
+
+```html
+<ul class='nav  navbar-nav '> ... </ul>
+```
+Navbars are responsive meta components that serve as navigation headers for your application or site. They begin collapsed (and are toggleable) in mobile views and become horizontal as the available viewport width increases.
+`.navbar-nav` is inline horizontally style and kind the same as nav-pills. But nav-pills is round border but, navbar-nav is a square border. 
+
+5) To be separate link items from the title. 
+```html
+<ul class='nav  navbar-nav navbar-right'> ... </ul>
+``` 
+this class will position unorder-list elements on right-hand side.
