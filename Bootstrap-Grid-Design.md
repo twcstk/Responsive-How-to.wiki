@@ -10,7 +10,7 @@ Let's look at our code in html. The pattern of coding to manage bootstrap column
 <body>
      <div class='container'>
         <div class='col-md-12'>
-          <h1>Begining With BootStrap</h1>
+          <h1>Begining With Bootstrap</h1>
         </div>
         <div class='col-md-6>
            <h2>The Fastest Way to Responsiver</h2>
