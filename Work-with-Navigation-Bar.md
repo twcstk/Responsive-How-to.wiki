@@ -98,7 +98,7 @@ It's created unorder-list on the same line with tab style for each items.
 Navbars are responsive meta components that serve as navigation headers for your application or site. They begin collapsed (and are toggleable) in mobile views and become horizontal as the available viewport width increases.
 `.navbar-nav` is inline horizontally style and kind the same as nav-pills. But nav-pills is round border but, navbar-nav is a square border. 
 
-5) To be separate link items from the title. 
+5) To separate the link items from the title. We need to manage their position on page. 
 ```html
 <ul class='nav  navbar-nav navbar-right'> ... </ul>
 ``` 
