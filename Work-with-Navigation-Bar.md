@@ -77,7 +77,9 @@ If you see from the preview updated page, there are default bullet icon next to 
 ```
 `.nav` is similar to `.btn` or `.glyphicon`. It's starting point that we can use with other classes.
 
-4) **`.nav` Modifiers**
+4) **`.,.nav` Modifiers**
+
+Navs available in Bootstrap have shared markup, starting with the base .nav class, as well as shared states. Swap modifier classes to switch between each style.
 
 There are few modifiers for the `.nav` class with modifiers that we can be used throughout a page. or main-navigation or a subnav on your page.
 
