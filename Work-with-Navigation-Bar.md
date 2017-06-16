@@ -14,24 +14,24 @@ We would like a title of the page to really stand out. And we really want some i
       <h1>Begining With Bootstrap</h1>
       </div>
     </div>
- </div>
+  </div>
 ```
 One major different of navigation is, we have no longer to use a grid in the navigation system. So, we can remove row and grid column out of source code. 
 
 **Why we don't use a grid here?**
 
-`Because we want our elements here in the navigation to be determined by its content rather than by a grid system.`
+_Because we want our elements here in the navigation to be determined by its content rather than by a grid system._
 
 We will see how that allows us to build more flexible navigation throughout this section.  
 
 ```html
   <div class='container '>
-      <h1>Begining With Bootstrap</h1>
 
-    </div>
+      <h1>Begining With Bootstrap</h1>
+ 
  </div>
 ```
-We'll start our navigation with some of links that are already in our footer.
+We'll start our navigation with some of the links that are already in our footer.
 
 ```html
   <div class='container '>
@@ -96,10 +96,12 @@ It's created unorder-list on the same line with tab style for each items.
 <ul class='nav  navbar-nav '> ... </ul>
 ```
 Navbars are responsive meta components that serve as navigation headers for your application or site. They begin collapsed (and are toggleable) in mobile views and become horizontal as the available viewport width increases.
-`.navbar-nav` is inline horizontally style and kind the same as nav-pills. But nav-pills is round border but, navbar-nav is a square border. 
+`.navbar-nav` is in line horizontally style and kind the same as nav-pills. But nav-pills is round border but, navbar-nav is a square border. 
 
-5) To separate the link items from the title. We need to manage their position on page. 
+5) To separate the link items from the brand on the right side. We need to manage their position on page by using `.nav-right`
+
 ```html
 <ul class='nav  navbar-nav navbar-right'> ... </ul>
 ``` 
 this class will position unorder-list elements on right-hand side.
+
