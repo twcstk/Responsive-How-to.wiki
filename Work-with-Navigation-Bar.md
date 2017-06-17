@@ -64,9 +64,9 @@ If you see from the preview updated page, there are default bullet icon next to 
 ```
 2)  Add class `.navbar-brand` into `a` tag. This Bootstrap class specifies that the text or images represented your brand and will be position way over to the left side of the page.  If you check in your browser now, our link elements and navigation brand are at least on the same line. 
 
-`.navbar-brand` is a great place for you to put your site logo as well. And it's a common pattern at the very top of your left corner of your website, link back to your homepage. And it's a place that people will have the first look when they visit the page.
+`.navbar-brand` is a great place for you to put your site logo as well. And it's a common pattern at the very top of your left corner of your website, link back to your homepage. And it's a place that people will have the first look when they visit the page.https://github.com/twcstk/Responsive-How-to/wiki/_new
 
-3) To clean up bullet from the link, One easy way to use component `.nav` in `<ul>` element. This will add padding and define for all items are links.
+3) To clean up the bullet from the link, One easy way to use component `.nav` in `<ul>` element. This will add padding and define for all items are links.
 
 ```html
   <div class='container '>
@@ -95,10 +95,19 @@ It's created unorder-list on the same line with tab style for each items.
 ![nav-tabs](https://github.com/twcstk/Responsive-How-to/blob/master/images/bootstrap-nav-tabs-active.png)
 
 ```html
-<ul class='nav  navbar-nav '> ... </ul>
-```
+
+#### Special Quiz
+Let's try other 2 modifiers `.nav-stacked` and `.nav-justified`. What's happening on your browser? 
+
+*** 
+#### Navbar
+
 Navbars are responsive meta components that serve as navigation headers for your application or site. They begin collapsed (and are toggleable) in mobile views and become horizontal as the available viewport width increases.
 `.navbar-nav` is in line horizontally style and kind the same as nav-pills. But nav-pills is round border but, navbar-nav is a square border. 
+To make the items present as navigation bar line we use `.navbar-nav` as below 
+
+<ul class='nav  navbar-nav '> ... </ul>
+```
 
 5) To separate the link items from the brand on the right side. We need to manage their position on page by using `.nav-right`
 
