@@ -24,6 +24,10 @@
 ## Chapter 5
 + [[More on Bootstrap Style]]
 + [[Work with Navigation Bar]]
++ [[Nav and Navbar]]
+
+## Chapter 6
+
 
 # Advance With Bootstrap
 [[To be continued....]]
