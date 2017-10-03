@@ -5,11 +5,10 @@ There are two ways to start using Bootstrap on your own web site.
 You can:
 ### 1. Download Bootstrap from [getbootstrap.com](http://getbootstrap.com)  
    Bootstrap has a few easy ways to quickly get started, each one appealing to a different skill level and use case
- ```
-     1. Bootstrap (Precompile) --> Just Use It
-     2. Source Code --> Expert Need to make your own Bootstrap style 
-     3. Sass --> Used for creating stylesheets that allows writing code more efficiently and is easy to maintain.
- ```
+
+*  Bootstrap (Precompile) --> Just Use It
+*  Source Code --> Expert Need to make your own Bootstrap style 
+*  Sass --> Used for creating stylesheets that allows writing code more efficiently and is easy to maintain.
 
 ### 2. Include Bootstrap from a CDN (Content Delivery Network)
 
