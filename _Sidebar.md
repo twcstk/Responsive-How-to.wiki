@@ -27,7 +27,7 @@
 + [[Nav and Navbar]]
 
 ## Chapter 6
-+ [[Javascript Plugins]]
++ [[Need some interaction - Javascript Plugins #1]]
 
 # Advance With Bootstrap
 [[To be continued....]]
