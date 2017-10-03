@@ -8,9 +8,10 @@ In an extra small size, we cannot have a brand title and navigation list on the 
 
 ### Our Existing Navigation 
 
-Here's the navigation we've build so far. it has a `.navbar` with a `.container` inside of it.
+Here's the navigation we had built so far. it has a `.navbar` with a `.container` inside of it.
 
-<div class='navbar navbar-default navbar-fixed-top'>
+```htm
+<div class='navbar navbar-default navbar-static-top'>
   <div class='container '>
       <a href="/" class="navbar-brand">Begining With Bootstrap</a>
       <ul class=" nav navbar-nav navbar-right">
@@ -20,4 +21,4 @@ Here's the navigation we've build so far. it has a `.navbar` with a `.container`
       </ul>
   </div>
 </div> 
-
+```
